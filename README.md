@@ -54,16 +54,16 @@ role-based navbar, job list with search / filters / pagination, job details with
 ## Prompt 7 (Review) -> "in a new conversation" (It hasn't been run yet)
 ```text
 Use the code-review skill to review all code. List issues as High / Medium / Low and fix High.
-Confirm "npm run dev" runs withour errors, and give me a short manual test checklist using the demo accounts.
+Confirm "npm run dev" runs without errors, and give me a short manual test checklist using the demo accounts.
+```
 
-The demo accounts are,
-```
-Role	    Email	            Password
-Admin	    admin@demo.com	    admin123
-Employer	employer@demo.com	employer123
-Job seeker	seeker@demo.com	    seeker123
-```
-```
+### Demo Accounts
+
+| Role       | Email             | Password    |
+|------------|-------------------|-------------|
+| Admin      | admin@demo.com    | admin123    |
+| Employer   | employer@demo.com | employer123 |
+| Job seeker | seeker@demo.com   | seeker123   |
 
 ## Assignment
 
